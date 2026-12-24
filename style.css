@@ -1,5 +1,5 @@
 /* =========================================
-   PG GLAM STUDIO
+   PD GLAM STUDIO
    MAIN STYLESHEET
 ========================================= */
 
@@ -1174,15 +1174,21 @@ section {
     /* Navigation */
 
     nav {
-        padding: 12px 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 8px;
+        padding: 10px;
     }
 
     nav a {
         display: block;
+        margin: 0;
+        padding: 8px 5px;
+    }
 
-        margin: 8px;
-
-        padding: 6px;
+    section {
+        scroll-margin-top: 110px;
     }
 
 
@@ -1389,5 +1395,11 @@ section {
         animation: none;
 
         transition: none;
+    }
+
+    .hero-slideshow img:first-child,
+    .services-slideshow img:first-child {
+        opacity: 1;
+        transform: none;
     }
 }
