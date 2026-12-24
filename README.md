@@ -52,7 +52,7 @@ The booking form is connected to **Formspree** for receiving appointment submiss
 - GitHub
 - GitHub Pages
 🌐 Live Website
-https://cudjoeeben28-dot.github.io/PG-Glam-Studio/
+https://cudjoeeben28-dot.github.io/PD-Glam-Studio/
 
 **Deployment**
 The website is hosted using GitHub Pages from the main branch.
