@@ -17,7 +17,7 @@ The website currently showcases:
 - Makeup
 
 ## Perfumes
-PD Glam Studio also sells perfumes. Customers can message the studio to ask about currently available fragrances and prices.
+PD Glam Studio also sells perfumes, including Bodycology Whipped Vanilla, Aventos Blue for Him, Club de Nuit Intense Man and Zara Man. Customers can message the studio to ask about current availability and prices.
 
 ## Gallery
 The gallery currently features:
@@ -87,6 +87,10 @@ PD-Glam-Studio/
     ├── Frontal installation.jpeg
     ├── Lash extension.jpeg
     ├── Make up.jpeg
-    └── Nails.jpeg
+    ├── Nails.jpeg
+    ├── perfume-whipped-vanilla.jpg
+    ├── perfume-aventos-blue-for-him.jpg
+    ├── perfume-club-de-nuit-intense-man.jpg
+    └── perfume-zara-man.jpg
 
     
