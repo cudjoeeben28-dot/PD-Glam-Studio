@@ -1,5 +1,5 @@
 /* =========================================
-   PG GLAM STUDIO
+   PD GLAM STUDIO
    BOOKING SCRIPT
 ========================================= */
 
@@ -11,6 +11,7 @@
 const dateInput = document.querySelector("#date");
 const form = document.querySelector("#booking-form");
 const bookingMessage = document.querySelector("#booking-message");
+const submitButton = form.querySelector('button[type="submit"]');
 
 
 /* =========================================
@@ -143,6 +144,9 @@ form.addEventListener(
         bookingMessage.textContent =
             "Sending your appointment request...";
 
+        submitButton.disabled = true;
+        submitButton.setAttribute("aria-busy", "true");
+
 
         /* ================================
            PREPARE FORM DATA
@@ -220,6 +224,11 @@ form.addEventListener(
                 "Booking submission error:",
                 error
             );
+
+        } finally {
+
+            submitButton.disabled = false;
+            submitButton.removeAttribute("aria-busy");
 
         }
 
