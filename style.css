@@ -505,6 +505,40 @@ nav a:hover::after {
 
 
 /* =========================================
+   PERFUMES
+========================================= */
+
+.perfumes {
+    padding: 80px 20px;
+    background-color: #f6e6e1;
+}
+
+.perfumes-card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 50px 40px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(47, 27, 45, 0.12);
+}
+
+.perfumes h2 {
+    margin: 0 0 15px;
+    font-size: 36px;
+    color: #2f1b2d;
+}
+
+.perfumes p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #444;
+}
+
+
+/* =========================================
    GALLERY
 ========================================= */
 
@@ -1229,6 +1263,25 @@ section {
         width: 90%;
 
         max-width: 350px;
+    }
+
+
+    /* Perfumes */
+
+    .perfumes {
+        padding: 60px 15px;
+    }
+
+    .perfumes-card {
+        padding: 35px 25px;
+    }
+
+    .perfumes h2 {
+        font-size: 30px;
+    }
+
+    .perfumes p {
+        font-size: 16px;
     }
 
 
