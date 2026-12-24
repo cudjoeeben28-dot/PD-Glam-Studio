@@ -16,6 +16,9 @@ The website currently showcases:
 - Lash Extension
 - Makeup
 
+## Perfumes
+PD Glam Studio also sells perfumes, including Bodycology Whipped Vanilla, Aventos Blue for Him, Club de Nuit Intense Man and Zara Man. Customers can message the studio to ask about current availability and prices.
+
 ## Gallery
 The gallery currently features:
 - Wigs Making
@@ -52,7 +55,7 @@ The booking form is connected to **Formspree** for receiving appointment submiss
 - GitHub
 - GitHub Pages
 🌐 Live Website
-https://cudjoeeben28-dot.github.io/PG-Glam-Studio/
+https://cudjoeeben28-dot.github.io/PD-Glam-Studio/
 
 **Deployment**
 The website is hosted using GitHub Pages from the main branch.
@@ -84,6 +87,10 @@ PD-Glam-Studio/
     ├── Frontal installation.jpeg
     ├── Lash extension.jpeg
     ├── Make up.jpeg
-    └── Nails.jpeg
+    ├── Nails.jpeg
+    ├── perfume-whipped-vanilla.jpg
+    ├── perfume-aventos-blue-for-him.jpg
+    ├── perfume-club-de-nuit-intense-man.jpg
+    └── perfume-zara-man.jpg
 
     

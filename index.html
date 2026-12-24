@@ -11,7 +11,7 @@
 
     <meta
         name="description"
-        content="PD Glam Studio offers professional wigs making, hair braiding, frontal installation, nails, manicure, pedicure, lash extensions and makeup services."
+        content="PD Glam Studio offers wigs, hair braiding, frontal installation, nail care, pedicure, lash extensions, makeup and perfumes."
     >
 
     <link rel="stylesheet" href="style.css">
@@ -40,13 +40,15 @@
          NAVIGATION
     ========================================== -->
 
-    <nav>
+    <nav aria-label="Main navigation">
 
         <a href="#home">Home</a>
 
         <a href="#about">About</a>
 
         <a href="#services">Services</a>
+
+        <a href="#perfumes">Perfumes</a>
 
         <a href="#gallery">Gallery</a>
 
@@ -321,6 +323,66 @@
 
 
         <!-- =========================================
+             PERFUMES
+        ========================================== -->
+
+        <section class="perfumes" id="perfumes" aria-labelledby="perfumes-heading">
+
+            <div class="perfumes-card">
+
+                <h2 id="perfumes-heading">
+                    Perfumes
+                </h2>
+
+                <p>
+                    PD Glam Studio also sells perfumes. Contact us on WhatsApp
+                    to ask about currently available fragrances and prices.
+                </p>
+
+                <div class="perfume-grid">
+
+                    <article class="perfume-product">
+                        <img src="images/perfume-whipped-vanilla.jpg" alt="Bodycology Whipped Vanilla fragrance mist">
+                        <h3>Bodycology Whipped Vanilla</h3>
+                        <p>Fragrance mist</p>
+                    </article>
+
+                    <article class="perfume-product">
+                        <img src="images/perfume-aventos-blue-for-him.jpg" alt="Aventos Blue for Him perfume bottle and box">
+                        <h3>Aventos Blue for Him</h3>
+                        <p>Eau de parfum</p>
+                    </article>
+
+                    <article class="perfume-product">
+                        <img src="images/perfume-club-de-nuit-intense-man.jpg" alt="Club de Nuit Intense Man perfume box">
+                        <h3>Club de Nuit Intense Man</h3>
+                        <p>Eau de toilette</p>
+                    </article>
+
+                    <article class="perfume-product">
+                        <img src="images/perfume-zara-man.jpg" alt="Zara Man perfume bottle and box">
+                        <h3>Zara Man</h3>
+                        <p>Eau de parfum</p>
+                    </article>
+
+                </div>
+
+                <a
+                    href="https://wa.me/233243964753?text=Hello%20PD%20Glam%20Studio%2C%20I%27m%20interested%20in%20your%20perfumes.%20Please%20share%20available%20fragrances%20and%20prices."
+                    class="whatsapp-button"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    Ask about perfumes on WhatsApp
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
              GALLERY
         ========================================== -->
 
@@ -344,7 +406,7 @@
 
                     <img
                         src="images/Wigs Making.jpeg"
-                        alt="Wigs Making at PG Glam Studio"
+                        alt="Finished wig styled at PD Glam Studio"
                     >
 
                     <h3>
@@ -359,7 +421,7 @@
 
                     <img
                         src="images/Frontal installation.jpeg"
-                        alt="Frontal Installation at PG Glam Studio"
+                        alt="Frontal installation on a client at PD Glam Studio"
                     >
 
                     <h3>
@@ -374,7 +436,7 @@
 
                     <img
                         src="images/Lash extension.jpeg"
-                        alt="Lash Extension at PG Glam Studio"
+                        alt="Lash extension treatment at PD Glam Studio"
                     >
 
                     <h3>
@@ -389,7 +451,7 @@
 
                     <img
                         src="images/Make up.jpeg"
-                        alt="Makeup at PG Glam Studio"
+                        alt="Makeup look at PD Glam Studio"
                     >
 
                     <h3>
@@ -458,8 +520,8 @@
 
                     <p>
 
-                        From hair and wigs to nails, lashes and makeup,
-                        we are dedicated to helping every client feel
+                        From hair and wigs to nails, lashes, makeup and
+                        perfumes, we are dedicated to helping every client feel
                         confident and beautiful.
 
                     </p>
@@ -533,6 +595,8 @@
                         type="text"
                         id="name"
                         name="name"
+                        autocomplete="name"
+                        required
                         placeholder="Enter your full name"
                     >
 
@@ -546,6 +610,8 @@
                         type="email"
                         id="email"
                         name="email"
+                        autocomplete="email"
+                        required
                         placeholder="Enter your email"
                     >
 
@@ -559,6 +625,8 @@
                         type="tel"
                         id="phone"
                         name="phone"
+                        autocomplete="tel"
+                        required
                         placeholder="Enter your phone number"
                     >
 
@@ -571,6 +639,7 @@
                     <select
                         id="service"
                         name="service"
+                        required
                     >
 
                         <option value="">
@@ -621,6 +690,7 @@
                         type="date"
                         id="date"
                         name="date"
+                        required
                     >
 
 
@@ -633,6 +703,7 @@
                         type="time"
                         id="time"
                         name="time"
+                        required
                     >
 
 
@@ -657,7 +728,7 @@
                     </button>
 
 
-                    <p id="booking-message"></p>
+                    <p id="booking-message" role="status" aria-live="polite" aria-atomic="true"></p>
 
 
                 </form>

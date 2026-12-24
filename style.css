@@ -1,5 +1,5 @@
 /* =========================================
-   PG GLAM STUDIO
+   PD GLAM STUDIO
    MAIN STYLESHEET
 ========================================= */
 
@@ -500,6 +500,75 @@ nav a:hover::after {
 
     line-height: 1.6;
 
+    color: #555;
+}
+
+
+/* =========================================
+   PERFUMES
+========================================= */
+
+.perfumes {
+    padding: 80px 20px;
+    background-color: #f6e6e1;
+}
+
+.perfumes-card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 50px 40px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(47, 27, 45, 0.12);
+}
+
+.perfumes h2 {
+    margin: 0 0 15px;
+    font-size: 36px;
+    color: #2f1b2d;
+}
+
+.perfumes p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.perfume-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 35px 0 30px;
+}
+
+.perfume-product {
+    overflow: hidden;
+    background: #fff8f5;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(47, 27, 45, 0.1);
+}
+
+.perfume-product img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.perfume-product h3 {
+    margin: 14px 10px 5px;
+    font-size: 16px;
+    line-height: 1.35;
+    color: #2f1b2d;
+}
+
+.perfume-product p {
+    margin: 0 10px 16px;
+    font-size: 14px;
+    line-height: 1.4;
     color: #555;
 }
 
@@ -1174,15 +1243,21 @@ section {
     /* Navigation */
 
     nav {
-        padding: 12px 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 8px;
+        padding: 10px;
     }
 
     nav a {
         display: block;
+        margin: 0;
+        padding: 8px 5px;
+    }
 
-        margin: 8px;
-
-        padding: 6px;
+    section {
+        scroll-margin-top: 110px;
     }
 
 
@@ -1223,6 +1298,39 @@ section {
         width: 90%;
 
         max-width: 350px;
+    }
+
+
+    /* Perfumes */
+
+    .perfumes {
+        padding: 60px 15px;
+    }
+
+    .perfumes-card {
+        padding: 35px 25px;
+    }
+
+    .perfumes h2 {
+        font-size: 30px;
+    }
+
+    .perfumes p {
+        font-size: 16px;
+    }
+
+    .perfume-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 28px;
+    }
+
+    .perfume-product h3 {
+        font-size: 14px;
+    }
+
+    .perfume-product p {
+        font-size: 13px;
     }
 
 
@@ -1389,5 +1497,11 @@ section {
         animation: none;
 
         transition: none;
+    }
+
+    .hero-slideshow img:first-child,
+    .services-slideshow img:first-child {
+        opacity: 1;
+        transform: none;
     }
 }
