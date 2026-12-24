@@ -16,6 +16,9 @@ The website currently showcases:
 - Lash Extension
 - Makeup
 
+## Perfumes
+PD Glam Studio also sells perfumes. Customers can message the studio to ask about currently available fragrances and prices.
+
 ## Gallery
 The gallery currently features:
 - Wigs Making
